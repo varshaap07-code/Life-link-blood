@@ -1,0 +1,13 @@
+{
+  "name": "lifelink-blood",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LifeLink Blood full-stack web application",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c red,cyan \"npm.cmd --prefix server run dev\" \"npm.cmd --prefix client run dev\"",
+    "build": "npm.cmd --prefix server run build && npm.cmd --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
